@@ -4,7 +4,7 @@
 
 ---
 
-## 🛠️ Mi Proyecto Principal: `STK` y `SCAN4ME'
+## 🛠️ Mi Proyecto Principal: `STK` y `SCAN4ME
 
 * **`stk`:** System Tool Kit, es una herramienta integral de mantenimiento y gestión de sistema, backups, rendimiento, servicios, Auditoria de Seguridad entre otras funciones. Simplifica en un programa la administración de cualquier sistema GNU/Linux.
 * **`scan4me` (Bash & Python GUI):** Herramienta de reconocimiento de red y escaneo de vulnerabilidades. He creado tanto una versión en Bash para terminal con FZF, la versión más actualizada y otra con interfaz gráfica (GUI) en Python.
